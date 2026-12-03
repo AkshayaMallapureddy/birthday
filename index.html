@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="A little birthday surprise made with love."
+    />
+    <meta name="theme-color" content="#2b101c" />
+    <title>A Birthday Surprise for You💗</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <div class="ambient-hearts" aria-hidden="true"></div>
+    <div class="confetti-layer" aria-hidden="true"></div>
+
+    <header class="welcome-screen" id="welcome">
+      <div class="welcome-content">
+        <p class="eyebrow">A little something, just for you</p>
+        <h1>Hey <span data-personalization="nickname">My Love</span> <span aria-hidden="true">❤️</span></h1>
+        <p class="welcome-subtitle">I have a little surprise for you...</p>
+
+        <div class="gift" aria-hidden="true">
+          <span class="gift-bow"></span>
+          <span class="gift-lid"></span>
+          <span class="gift-box"></span>
+        </div>
+
+        <a class="button button-primary" id="open-surprise" href="#birthday">
+          Open Your Surprise
+          <span aria-hidden="true">♥</span>
+        </a>
+        <p class="welcome-note">Best opened with the sound on, if you like.</p>
+      </div>
+      <a class="scroll-cue" href="#birthday" aria-label="Scroll to the surprise">
+        <span aria-hidden="true">↓</span>
+      </a>
+    </header>
+
+    <main>
+      <section class="section birthday-section" id="birthday" aria-labelledby="birthday-title">
+        <div class="section-content celebration-content">
+          <p class="eyebrow">Today is all about you</p>
+          <h2 id="birthday-title">
+            HAPPY BIRTHDAY<br />
+            <span>MY LOVE <span aria-hidden="true">❤️</span></span>
+          </h2>
+          <p class="birthday-message" data-personalization="birthday-message">
+            <!-- Replace this sample with your own birthday message. -->
+            The world became a little more beautiful the day you were born...
+          </p>
+          <div class="celebration-decor" aria-hidden="true">
+            <span class="balloon balloon-one"></span>
+            <span class="balloon balloon-two"></span>
+            <span class="balloon balloon-three"></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section story-section" id="our-story" aria-labelledby="story-title">
+        <div class="section-content">
+          <p class="eyebrow">A few things I want you to know</p>
+          <h2 class="section-title" id="story-title">Our little story</h2>
+          <p class="section-intro">
+            There are a thousand reasons you make life brighter. Here are a few
+            I want to celebrate today.
+          </p>
+
+          <div class="story-grid">
+            <article class="story-card">
+              <span class="story-number" aria-hidden="true">01</span>
+              <h3>What makes you special</h3>
+              <p><!-- Replace with what makes him special to you. -->
+                The way you trust me to stay loyal and never doubt my love makes you so special to me🥹
+              </p>
+            </article>
+            <article class="story-card">
+              <span class="story-number" aria-hidden="true">02</span>
+              <h3>Why I love you</h3>
+              <p><!-- Replace with your own reasons. -->
+                I love you not just for the way you make me feel, but for the person you are. Your little efforts, your care, your trust, and even your smallest gestures make me fall in love with you a little more every day 😘
+              </p>
+            </article>
+            <article class="story-card">
+              <span class="story-number" aria-hidden="true">03</span>
+              <h3>A memory I keep close</h3>
+              <p><!-- Replace with a real shared memory. -->
+                I wish I could pause time during our happiest moments, just so I could live them with you a little longer 🩵
+              </p>
+            </article>
+          </div>
+
+          <div class="timeline" aria-label="Our special memories">
+            <article class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <p class="timeline-label">A moment to remember</p>
+              <h3><!-- Replace with a date, place, or occasion. -->One of my favourite days</h3>
+              <p><!-- Replace with a real memory; no details are assumed. -->
+                I still remember how we used to walk all the way home after college, even when we could have gone another way. We did it just because we wanted to spend a little more time together. Those extra walks, our endless talks and those few stolen moments became some of my favourite memories 🤗 
+              </p>
+            </article>
+            <article class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <p class="timeline-label">And all the little things</p>
+              <h3><!-- Replace with a second memory title. -->The everyday magic</h3>
+              <p><!-- Replace with another personal memory. -->
+                It's not always about big surprises or special occasions. Even our silly talks, little fights, random laughs and small moments make my everyday beautiful. With you, even ordinary days feel special🫂
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section gallery-section" id="memories" aria-labelledby="gallery-title">
+        <div class="section-content">
+          <p class="eyebrow">Little snapshots of us</p>
+          <h2 class="section-title" id="gallery-title">Our memories</h2>
+          <p class="section-intro">
+            A few moments I never want to forget. Tap a photo to see it up close.
+          </p>
+
+          <div class="photo-gallery">
+            <button class="photo-card" type="button" data-lightbox
+              data-caption="A cosy moment together">
+              <img src="images/memory1.png" alt="A cosy illustrated moment together" loading="lazy" />
+              <span class="photo-caption">My happy place</span>
+            </button>
+            <button class="photo-card" type="button" data-lightbox
+              data-caption="A little happiness during the drive">
+              <img src="images/memory2.png" alt="A couple sharing a happy moment in a car" loading="lazy" />
+              <span class="photo-caption">The road together</span>
+            </button>
+            <button class="photo-card" type="button" data-lightbox
+              data-caption="Wednesday, 05-Jun-2024">
+              <img src="images/memory3.png" alt="A special date and matching heart illustration" loading="lazy" />
+              <span class="photo-caption">Our special date</span>
+            </button>
+            <button class="photo-card" type="button" data-lightbox
+              data-caption="The warmth in every little touch">
+              <img src="images/memory4.png" alt="Two hands holding together with henna" loading="lazy" />
+              <span class="photo-caption">Never let go</span>
+            </button>
+            <button class="photo-card" type="button" data-lightbox
+              data-caption="Saturday, 4:48 PM">
+              <img src="images/memory5.png" alt="Two hands held together in a colourful illustrated moment" loading="lazy" />
+              <span class="photo-caption">Holding on</span>
+            </button>
+            <button class="photo-card" type="button" data-lightbox
+              data-caption="Just us, being us">
+              <img src="images/memory6.png" alt="A couple smiling together" loading="lazy" />
+              <span class="photo-caption">Us, being us</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section letter-section" id="love-letter" aria-labelledby="letter-title">
+        <div class="section-content letter-content">
+          <p class="eyebrow">A few words from my heart</p>
+          <h2 class="section-title" id="letter-title">A letter for you</h2>
+          <button
+            class="envelope"
+            id="open-letter"
+            type="button"
+            aria-expanded="false"
+            aria-controls="letter-copy"
+          >
+            <span class="envelope-flap" aria-hidden="true"></span>
+            <span class="envelope-letter" aria-hidden="true">For you, with love</span>
+            <span class="envelope-label">Kuncham mana language lo express chedhamaaaa😜...Tap to open your letter</span>
+          </button>
+
+          <article class="letter-paper" id="letter-copy" hidden>
+            <p class="letter-greeting">Thanu anthaa special aa?🤔</p>
+            <div class="letter-body" id="letter-text">
+              <!-- Replace this whole letter with your personal message. -->
+              <p>
+                Yes🙂‍↕️....special ante it can't be expressed in words....naku ni paina unna love ki special anna chinna word saripodhu🥰....u r special...entha ante ni okka smile naa day mothanni special feel ayyela chestundhi🫠.....entha ante, ni gurinchi alochistu nannu Nene marchipoye antha😩..."nen unna kadhaaa bgrmm"ee okka mataaa nv tappa Inka evaru vadhu anipistundhi🥹....Enni godavalu ayina malli frst nunchi start chedham ane anipistundhi kani vadhileyali ane thought ke opiri aagipoyinattu untundhi🫂....rojanthaaa nikosam alochinchina takkuve anipistundhii💞.....Idhi anthaa kaadhuu kani rajesh ane name vinte automatic ga blush vachestundhi🙈🤗....marii anthaa pichii enti rajeshuuuuuu nuvvante💗.....nv rojuki 10 mins manchiga matladithe chaalu....ronjantha adhey gurthu techukuni happy gaa untaa🥳😍.....Nikosam em chesina tappu ledhu anipistundhii....naku tlsuu maatalu kaadhu effort matters ani kani nen Intha pichi ga love chesina okeokka abbayi nuvvu🤗😘...Ee pichidanni vadhileyavu kadhaa rajeshuuuu🖇️....lifelong nathone undu Rajeshuuu🤌🏻....oka roju nv kachitanga telsukuntav rajeshuuu Naku nv ante entha istamooo💘.....Naku tlsuu nen ninnu chalaaa hurt chestha anii kani nikanna Nene ekkuva hurt avutha rajeshuuuuuu tarvataa🥹🥹....I love youuuuu soooooooooo muchhhh rajeshuuuuuuuu😘🤗🫠💞.....chalaa ante chalaaaaaaa chalaaaaaa istam rajeshuuuu nuvvante.....I'm sorry if I hurt u anytime kani nv lekunda assalu undalenuu rajeshuuuuuu 🥺....and once again happy birthday bangarammmm 🤗😘😘🩵
+              </p>
+            </div>
+            <p class="letter-signoff">With all my love,</p>
+            <p class="letter-signature"><!-- Add your name or sign-off. -->Forever your AkkiRajesh💕</p>
+          </article>
+        </div>
+      </section>
+
+      <audio id="background-audio" loop autoplay preload="auto" hidden>
+        <source src="music/birthday-song.mp3" type="audio/mpeg" />
+        Your browser does not support audio playback.
+      </audio>
+
+      <section class="section final-section" id="forever" aria-labelledby="final-title">
+        <div class="section-content final-content">
+          <p class="eyebrow">Niku nachindhoo ledho telidhu kani...chadivinantha time ni face paina smile untundhi ane anukuntunanuu rajeshuuuu😁...</p>
+          <h2 class="section-title" id="final-title">Ee special day nenu ni pakkana lekapovachu but hope u feel my presence whenever someone calls u "Rajeshuuuuuu" <span aria-hidden="true">❤️</span></h2>
+          <p>happy Happy Happyy birthdayyy nanaaaaaaaa😘🤗💗</p>
+          <p class="final-signoff">Forever Yours <span aria-hidden="true">❤️</span></p>
+          <div class="final-hearts" aria-hidden="true">♡　♥　♡</div>
+        </div>
+      </section>
+    </main>
+
+    <dialog class="lightbox" id="photo-lightbox" aria-label="Photo viewer">
+      <button class="lightbox-close" type="button" aria-label="Close photo">×</button>
+      <img class="lightbox-image" alt="" />
+      <p class="lightbox-caption"></p>
+    </dialog>
+  </body>
+</html>
